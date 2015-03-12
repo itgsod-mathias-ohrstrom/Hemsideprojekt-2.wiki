@@ -1,0 +1,5 @@
+![Startsida](http://i.imgur.com/JzmpVcb.png)
+![Kurser](http://i.imgur.com/lSprG5a.png)
+![Om oss](http://i.imgur.com/M9aohQV.png)
+![Efter skolan](http://i.imgur.com/FA3e6fa.png)
+![Kontakt](http://i.imgur.com/QvD8r0b.png)
